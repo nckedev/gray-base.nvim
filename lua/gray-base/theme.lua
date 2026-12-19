@@ -717,6 +717,9 @@ local function generate_hlgroups(opts)
 		["@lsp.type.decorator.rust"] = { fg = palette.bg6 },
 		["@lsp.type.derive.rust"] = { fg = palette.bg7 },
 		["@lsp.type.attributeBracket.rust"] = { fg = palette.bg7 },
+
+		--roc lsp
+		["@lsp.type.type.roc"] = { link = "@type.roc" }
 	}
 end
 

@@ -18,7 +18,7 @@ local config = {
 		strings = 85,
 		cursor = { hue = 85, saturation = 40, lightness = 50 },
 		-- staturation of every color
-		saturation = 30,
+		saturation = 25,
 		lightness = 60,
 	},
 	-- sets the min and max lightness of the gray colors. 0 is the darkest when bg = dark and 0 is the brightest when bg = light,
